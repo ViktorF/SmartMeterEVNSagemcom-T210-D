@@ -1,4 +1,4 @@
-gurux-dlms
+gurux-dlms<=1.0.204
 beautifulsoup4
 paho-mqtt
 lxml
